@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "poscomp-prep",
+    "name": "POSCOMP Prep",
     "slug": "poscomp-prep",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -20,6 +20,24 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "expo-sqlite",
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/icon.png",
+          "color": "#1E3A8A"
+        }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/icon.png",
+          "resizeMode": "contain",
+          "backgroundColor": "#1E3A8A"
+        }
+      ]
+    ]
   }
 }
